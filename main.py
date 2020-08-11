@@ -1,3 +1,4 @@
+import helpers.session
 from fastapi import FastAPI
 from pysolar.solar import *
 from pydantic import BaseModel
@@ -18,6 +19,11 @@ import base64
 import io
 import histogram as hist
 from scipy.optimize import leastsq
+
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
 
 # Instance of FastAPI class
 app = FastAPI()
